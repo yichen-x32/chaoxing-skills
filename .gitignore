@@ -1,0 +1,9 @@
+node_modules/
+*.log
+cx_catalog.txt
+exam_paper.json
+preview_check.json
+plan.json
+docs.txt
+*.png
+*.jpg
